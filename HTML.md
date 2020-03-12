@@ -85,6 +85,18 @@ public static func <(lhs: HTML, rhs: HTML) -> Bool
 public mutating func appendInterpolation<T>(_ value: T) where T: CustomStringConvertible
 ```
 
+## appendInterpolation(comment:)
+
+``` swift
+public mutating func appendInterpolation(comment string: String)
+```
+
+## appendInterpolation(unsafeUnescaped:)
+
+``` swift
+public mutating func appendInterpolation(unsafeUnescaped string: String)
+```
+
 ## appendLiteral(\_:)
 
 ``` swift
