@@ -5,106 +5,74 @@ in a way that interprets values according to the context
 at which the interpolation occurs.
 
 ``` swift
-public struct HTML: LosslessStringConvertible, Equatable, Hashable
+public struct HTML:​ LosslessStringConvertible, Equatable, Hashable
 ```
 
 For more information,
-see [this project's README](https://github.com/NSHipster/HypertextLiteral).
+see [this project's README](https:​//github.com/NSHipster/HypertextLiteral).
 
 ## Inheritance
 
-`Equatable`, `Hashable`, `LosslessStringConvertible`
-
-## Nested Types
-
-[`HTML.HTML.HTML.Parser.State.QuotationMark.Disposition.HTML.HTML.HTML.HTML.StringInterpolation`](HTML_HTML_HTML_Parser_State_QuotationMark_Disposition_HTML_HTML_HTML_HTML_StringInterpolation)
+`Codable`, `Comparable`, `Equatable`, `ExpressibleByStringInterpolation`, `ExpressibleByStringLiteral`, `Hashable`, [`HypertextLiteralConvertible`](./HypertextLiteralConvertible), `LosslessStringConvertible`
 
 ## Initializers
 
-## init(\_:)
+### `init(_:​)`
 
 Creates an HTML object with the specified content.
 
 ``` swift
-public init(_ description: String)
+public init(_ description:​ String)
 ```
 
-  - Parameter description: The HTML content.
+#### Parameters
 
-## init(decoder:)
+  - description:​ The HTML content.
+
+### `init(decoder:​)`
 
 ``` swift
-public init(decoder: Decoder) throws
+public init(decoder:​ Decoder) throws
 ```
 
-## init(literalCapacity:interpolationCount:)
+### `init(stringLiteral:​)`
 
 ``` swift
-public init(literalCapacity: Int, interpolationCount: Int)
+public init(stringLiteral value:​ String)
 ```
 
-## init(stringInterpolation:)
+### `init(stringInterpolation:​)`
 
 ``` swift
-public init(stringInterpolation: StringInterpolation)
-```
-
-## init(stringLiteral:)
-
-``` swift
-public init(stringLiteral value: String)
+public init(stringInterpolation:​ StringInterpolation)
 ```
 
 ## Properties
 
-## description
+### `description`
 
 The HTML content.
 
 ``` swift
-var description: String
+var description:​ String
 ```
 
-## html
+### `html`
 
 ``` swift
-var html: HTML
+var html:​ HTML
 ```
 
 ## Methods
 
-## \<(lhs:rhs:)
+### `<(lhs:​rhs:​)`
 
 ``` swift
-public static func <(lhs: HTML, rhs: HTML) -> Bool
+public static func <(lhs:​ HTML, rhs:​ HTML) -> Bool
 ```
 
-## appendInterpolation(\_:)
+### `encode(to:​)`
 
 ``` swift
-public mutating func appendInterpolation<T>(_ value: T) where T: CustomStringConvertible
-```
-
-## appendInterpolation(comment:)
-
-``` swift
-public mutating func appendInterpolation(comment string: String)
-```
-
-## appendInterpolation(unsafeUnescaped:)
-
-``` swift
-public mutating func appendInterpolation(unsafeUnescaped string: String)
-```
-
-## appendLiteral(\_:)
-
-``` swift
-public mutating func appendLiteral(_ literal: String)
-```
-
-## encode(to:)
-
-``` swift
-public func encode(to encoder: Encoder) throws
+public func encode(to encoder:​ Encoder) throws
 ```

@@ -6,6 +6,12 @@ A type that customizes its representation in a hypertext literal.
 public protocol HypertextLiteralConvertible
 ```
 
-## Conforming Types
+## Requirements
 
-[`HTML.HTML.HTML.Parser.State.QuotationMark.Disposition.HTML.HTML.HTML.HTML.StringInterpolation`](HTML_HTML_HTML_Parser_State_QuotationMark_Disposition_HTML_HTML_HTML_HTML_StringInterpolation)
+## html
+
+A representation of this instance in a hypertext literal.
+
+``` swift
+var html:​ HTML
+```
