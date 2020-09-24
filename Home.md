@@ -4,7 +4,8 @@
     An object whose content can be created using string interpolation
     in a way that interprets values according to the context
     at which the interpolation occurs.
-  - [HTML.StringInterpolation](./HTML_StringInterpolation)
+  - [HTML.StringInterpolation](./HTML_StringInterpolation):​
+    The type each segment of a string literal containing interpolations should be appended to.
 
 # Protocols
 

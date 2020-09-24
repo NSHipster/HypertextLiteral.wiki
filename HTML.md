@@ -59,6 +59,8 @@ var description:​ String
 
 ### `html`
 
+A representation of this instance in a hypertext literal.
+
 ``` swift
 var html:​ HTML
 ```

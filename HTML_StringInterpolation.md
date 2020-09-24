@@ -1,5 +1,7 @@
 # HTML.StringInterpolation
 
+The type each segment of a string literal containing interpolations should be appended to.
+
 ``` swift
 public struct StringInterpolation:​ StringInterpolationProtocol
 ```
